@@ -1,2 +1,2 @@
-# my-app-next.js
+# My app in Next.js
 This repository is for practicing with Next.js
